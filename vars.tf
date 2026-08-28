@@ -20,7 +20,7 @@ variable "INSTANCE_TYPE" {
 
 variable "KEY_NAME" {
   default = "terra"
-}   
+}
 
 variable "db_password" {
   description = "RDS database password"

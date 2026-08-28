@@ -102,4 +102,9 @@ resource "aws_route_table_association" "rt-assoc-nat" {
   route_table_id = aws_route_table.RT-nat.id
 }
 
+resource "aws_route_table_association" "rt-assoc-nat-2" {
+  subnet_id      = aws_subnet.subnet-priv-2.id
+  route_table_id = aws_route_table.RT-nat.id
+}
+
 
